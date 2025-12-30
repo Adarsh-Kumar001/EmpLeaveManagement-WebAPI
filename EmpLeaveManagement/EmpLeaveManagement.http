@@ -1,0 +1,6 @@
+@EmpLeaveManagement_HostAddress = http://localhost:5030
+
+GET {{EmpLeaveManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
